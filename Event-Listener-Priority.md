@@ -1,5 +1,3 @@
-# Overview
-
 Every event listener tracked by an event bus has an invocation priority value. When events are emitted, event listeners are invoked in ascending order of priority value.
 
 > [!IMPORTANT]
